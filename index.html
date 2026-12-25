@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Workshop Accounting — Auto &amp; Bike Garage</title>
+  <title>Aarush Auto Care — Workshop Accounting</title>
   <meta name="description" content="Complete auto & bike repair garage accounting web app for Nepal: job cards, optional 13% VAT invoices, daybook, udharo credit ledger, inventory, staff payroll, P&L & VAT reports." />
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -284,7 +284,7 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
         </div>
         <div class="min-w-0">
-          <div id="sidebar-brand" class="font-semibold text-sm truncate">Sagarmatha Auto</div>
+          <div id="sidebar-brand" class="font-semibold text-sm truncate">Aarush Auto Care</div>
           <div class="text-xs text-[var(--muted-foreground)] truncate">Workshop Accounts</div>
         </div>
       </div>
@@ -316,7 +316,7 @@
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
           </div>
           <div class="min-w-0">
-            <div id="mobile-brand" class="font-semibold text-sm truncate">Sagarmatha Auto</div>
+            <div id="mobile-brand" class="font-semibold text-sm truncate">Aarush Auto Care</div>
           </div>
         </div>
         <div class="flex items-center gap-1.5">
@@ -861,11 +861,11 @@
       const curMonth = currentMonthISO();
       return {
         settings: {
-          workshopName: 'Sagarmatha Auto & Bike Works',
+          workshopName: 'Aarush Auto Care',
           tagline: 'Multi-Brand Bike, Scooter & Car Service Center',
           address: 'Kalanki Ring Road, Kathmandu, Nepal',
           phone: '+977 9841-234567',
-          email: 'accounts@sagarmathaauto.com.np',
+          email: 'accounts@aarushautocare.com.np',
           panVat: '609842315',
           invoicePrefix: 'INV-',
           jobPrefix: 'JOB-',
@@ -1020,6 +1020,8 @@
         if (raw) {
           const parsed = JSON.parse(raw);
           if (parsed && parsed.settings && Array.isArray(parsed.jobs)) {
+            if (parsed.settings.workshopName === 'Sagarmatha Auto & Bike Works') parsed.settings.workshopName = 'Aarush Auto Care';
+            if (parsed.settings.email === 'accounts@sagarmathaauto.com.np') parsed.settings.email = 'accounts@aarushautocare.com.np';
             return parsed;
           }
         }

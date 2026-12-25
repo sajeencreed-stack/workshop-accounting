@@ -1,4 +1,4 @@
-# Workshop Accounting (Auto & Bike Garage)
+# Aarush Auto Care — Workshop Accounting
 
 A fast, browser-based accounting app tailored for auto and bike repair workshops in Nepal (`NPR / Rs.` with optional `13% VAT`).
 
