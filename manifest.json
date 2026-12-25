@@ -1,0 +1,9 @@
+{
+  "name": "Workshop Accounting — Auto & Bike Garage",
+  "short_name": "Workshop Accounts",
+  "description": "Auto & bike repair garage accounting app with NPR currency, optional 13% VAT, job cards, daybook, udharo ledger, inventory, staff payroll, and P&L reports.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e"
+}
